@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre Mí - Desarrollo Web</title>
+
+  <!-- Enlace al CSS principal -->
+  <link rel="stylesheet" href="/Frontend/css/style.css" />
+
+  <!-- Iconos de Google -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+
+<body>
+  <!-- ===== Header ===== -->
+  <header>
+    <div class="header-title">
+      <h1>Gestión Académica</h1>
+    </div>
+
+    <div class="header-content">
+      <nav class="nav-bar">
+        <ol class="lista-nav">
+          <li class="links"><a href="/Frontend/index.html">Inicio</a></li>
+          <li class="links"><a href="/Frontend/about.html">Sobre Mí</a></li>
+          <li class="links"><a href="/Frontend/api.html">Api Externa</a></li>
+        </ol>
+      </nav>
+
+      <div class="user-section" id="userNav">
+        <button class="btn-logout" id="logoutBtn" aria-label="Cerrar sesión">
+          <span class="material-symbols-outlined">logout</span> Cerrar Sesión
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Main ===== -->
+  <main>
+    <!-- ===== Sección Sobre Mí ===== -->
+    <section class="sobre-mi">
+      <h3>Sobre Mí</h3>
+      <p>
+        Hola, soy <strong>Ieremy Saavedra</strong>, estudiante de Ingeniería de Sistemas. 
+        Me apasiona el desarrollo web, la tecnología y el aprendizaje constante. 
+        Soy disciplinado, responsable y siempre busco mejorar mis habilidades para crecer profesionalmente.
+      </p>
+    </section>
+
+    <!-- ===== Sección Formulario de Contacto ===== -->
+    <section class="seccion-formulario-1">
+      <div class="contenedor-formulario">
+        <h3>Contacto</h3>
+        <form id="formularioContacto">
+          <div class="datos">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required />
+          </div>
+
+          <div class="datos">
+            <label for="correo">Correo:</label>
+            <input type="email" id="correo" name="correo" required />
+          </div>
+
+          <div class="datos">
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+          </div>
+
+          <button type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Script ===== -->
+  <script src="/Frontend/js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/Frontend/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    />
+    <title>Parcial Desarrollo Web</title>
+  </head>
+  <body>
+    <header>
+      <div class="header-title">
+        <h1>Gestión Académica</h1>
+      </div>
+      <div class="header-content">
+        <nav class="nav-bar">
+          <ol class="lista-nav">
+            <li class="links"><a href="/Frontend/index.html">Inicio</a></li>
+            <li class="links"><a href="/Frontend/about.html">Sobre Mi</a></li>
+            <li class="links"><a href="/Frontend/api.html">Api Externa</a></li>
+          </ol>
+        </nav>
+        <div class="user-section" id="userNav">
+          <button class="btn-logout" id="logoutBtn" aria-label="Cerrar sesión">
+            <span class="material-symbols-outlined">logout</span> Cerrar Sesión
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section-pokemon">
+        <h3>Pokémon</h3>
+
+        <div class="datos search">
+          <input
+            type="text"
+            id="busqueda"
+            placeholder="Buscar Pokémon por nombre o ID"
+          />
+          <button id="buscarBtn">Buscar</button>
+        </div>
+
+        <div id="pokemons" class="pokemon-grid"></div>
+      </section>
+    </main>
+
+    <script type="module" src="/Frontend/js/app.js"></script>
+    <script type="module" src="/Frontend/js/api.js"></script>
+  </body>
+</html>
